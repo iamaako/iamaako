@@ -48,7 +48,40 @@
 
 <img src="assets/h-graph.svg" alt="04 // contribution_graph" width="100%">
 
-<img src="assets/graph.svg" alt="Contribution matrix: 3D skyline of my contributions over the last 12 months and weekly activity" width="100%">
+<details open name="year">
+<summary><a name="y12m"><img src="assets/tab-12m.svg" alt="Last 12 months: click to open" width="96%"></a></summary>
+
+<img src="assets/graph.svg" alt="3D skyline of my contributions over the last 12 months, with weekly activity" width="100%">
+
+</details>
+
+<details name="year">
+<summary><a name="y2026"><img src="assets/tab-2026.svg" alt="2026: click to open" width="96%"></a></summary>
+
+<img src="assets/graph-2026.svg" alt="3D skyline of my contributions in 2026, with weekly activity" width="100%">
+
+</details>
+
+<details name="year">
+<summary><a name="y2025"><img src="assets/tab-2025.svg" alt="2025: click to open" width="96%"></a></summary>
+
+<img src="assets/graph-2025.svg" alt="3D skyline of my contributions in 2025, with weekly activity" width="100%">
+
+</details>
+
+<details name="year">
+<summary><a name="y2024"><img src="assets/tab-2024.svg" alt="2024: click to open" width="96%"></a></summary>
+
+<img src="assets/graph-2024.svg" alt="3D skyline of my contributions in 2024, with weekly activity" width="100%">
+
+</details>
+
+<details name="year">
+<summary><a name="y2023"><img src="assets/tab-2023.svg" alt="2023: click to open" width="96%"></a></summary>
+
+<img src="assets/graph-2023.svg" alt="3D skyline of my contributions in 2023, with weekly activity" width="100%">
+
+</details>
 
 <details>
 <summary><b>⚙️ My setup & workflow</b></summary>

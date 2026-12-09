@@ -31,7 +31,7 @@ HEADINGS = [  # (file, number, polygon sides, label, hint)
     ("h-about", "01", 3, "about_me", "who I am"),
     ("h-stack", "02", 4, "tech_stack", "tools I build with"),
     ("h-stats", "03", 5, "github_stats", "numbers, live"),
-    ("h-graph", "04", 6, "contribution_graph", "last 12 months, auto-updated"),
+    ("h-graph", "04", 6, "contribution_graph", "click a year to switch"),
 ]
 # -------------------------------------------------------------------------------
 

@@ -9,6 +9,6 @@
 <text x="14" y="42" font-size="26" font-weight="800" fill="#04120a">04</text>
 <g transform="translate(112 32)"><g><polygon points="0,-15 13,-7.5 13,7.5 0,15 -13,7.5 -13,-7.5" fill="none" stroke="#39ff6a" stroke-width="2"/><polygon points="4,-6.9 8,0 4,6.9 -4,6.9 -8,0 -4,-6.9" fill="#39ff6a" fill-opacity=".25" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="24s" repeatCount="indefinite"/></g></g>
 <text x="146" y="42" font-size="26" font-weight="700"><tspan fill="#0e8a3a">// </tspan><tspan fill="#e6edf3">contribution_graph</tspan></text>
-<text x="850" y="38" font-size="13" fill="#8b949e" text-anchor="end">last 12 months, auto-updated</text>
+<text x="850" y="38" font-size="13" fill="#8b949e" text-anchor="end">click a year to switch</text>
 <g fill="#39ff6a"><polygon points="860,32 872,24 872,40" opacity=".35"/><polygon points="872,32 884,24 884,40" opacity=".65"/><polygon points="884,32 896,24 896,40"/></g>
 </svg>
