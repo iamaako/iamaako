@@ -356,6 +356,7 @@
 <path class="b f1" d="M828.3 286.8l16.2 0 0 17.7 -16.2 0z"/><path class="b s1" d="M849.5 279.3l-5 7.5 0 17.7 5 -7.5z"/><path class="b t1" d="M833.3 279.3l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f3" d="M844.5 245.2l16.2 0 0 59.3 -16.2 0z"/><path class="b s3" d="M865.7 237.7l-5 7.5 0 59.3 5 -7.5z"/><path class="b t3" d="M849.5 237.7l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M860.7 290.1l16.2 0 0 14.4 -16.2 0z"/><path class="b s1" d="M881.9 282.6l-5 7.5 0 14.4 5 -7.5z"/><path class="b t1" d="M865.7 282.6l16.2 0 -5 7.5 -16.2 0z"/>
+<path class="b f0" d="M876.9 302.9l16.2 0 0 1.6 -16.2 0z"/><path class="b s0" d="M898.1 295.4l-5 7.5 0 1.6 5 -7.5z"/><path class="b t0" d="M881.9 295.4l16.2 0 -5 7.5 -16.2 0z"/>
 <text x="77.6" y="323.8" font-size="11" fill="#8b949e">Jan</text>
 <text x="142.4" y="323.8" font-size="11" fill="#8b949e">Feb</text>
 <text x="207.2" y="323.8" font-size="11" fill="#8b949e">Mar</text>
@@ -439,7 +440,7 @@
 <text x="915.6" y="62" font-size="17" font-weight="700" fill="#39ff6a" text-anchor="middle">110d</text>
 <polygon points="784.4,28 863.2,28 853.2,70 774.4,70" fill="#0d1117" stroke="#0e8a3a" stroke-width="1.2"/>
 <text x="818.8" y="42" font-size="9" fill="#8b949e" text-anchor="middle" letter-spacing="1">ACTIVE</text>
-<text x="818.8" y="62" font-size="17" font-weight="700" fill="#39ff6a" text-anchor="middle">334/352</text>
+<text x="818.8" y="62" font-size="17" font-weight="700" fill="#39ff6a" text-anchor="middle">334/353</text>
 <polygon points="704.4,28 766.4,28 756.4,70 694.4,70" fill="#0d1117" stroke="#0e8a3a" stroke-width="1.2"/>
 <text x="730.4" y="42" font-size="9" fill="#8b949e" text-anchor="middle" letter-spacing="1">TOTAL</text>
 <text x="730.4" y="62" font-size="17" font-weight="700" fill="#39ff6a" text-anchor="middle">3,776</text>
@@ -453,6 +454,6 @@
 <rect x="115" y="578" width="11" height="11" rx="2" fill="#26a641"/>
 <rect x="130" y="578" width="11" height="11" rx="2" fill="#39d353"/>
 <text x="152" y="588" font-size="11" fill="#8b949e">more</text>
-<text x="960" y="588" font-size="11" fill="#8b949e" text-anchor="end">auto-updated 2026-12-18 21:56 UTC  //  peak day Aug 01</text>
+<text x="960" y="588" font-size="11" fill="#8b949e" text-anchor="end">auto-updated 2026-12-19 05:05 UTC  //  peak day Aug 01</text>
 <g stroke="#39ff6a" stroke-width="2" fill="none" stroke-linecap="square"><path d="M10 34V10H34"/><path d="M990 34V10H966"/><path d="M10 586V610H34"/><path d="M990 586V610H966"/></g>
 </svg>
