@@ -4,7 +4,6 @@
 <rect width="1000" height="620" fill="#0b0f14"/>
 <polygon points="82.3,249.8 950.7,249.8 912.7,306.8 44.3,306.8" fill="#0a0e13" stroke="#0e8a3a" stroke-opacity=".5" stroke-width="1"/>
 <path d="M87.2 249.8L49.2 306.8M152 249.8L114 306.8M216.8 249.8L178.8 306.8M281.6 249.8L243.6 306.8M346.4 249.8L308.4 306.8M411.2 249.8L373.2 306.8M476 249.8L438 306.8M540.8 249.8L502.8 306.8M605.6 249.8L567.6 306.8M670.4 249.8L632.4 306.8M735.2 249.8L697.2 306.8M800 249.8L762 306.8M864.8 249.8L826.8 306.8M929.6 249.8L891.6 306.8M80.8 252L949.2 252M75.8 259.5L944.2 259.5M70.8 267L939.2 267M65.8 274.5L934.2 274.5M60.8 282L929.2 282M55.8 289.5L924.2 289.5M50.8 297L919.2 297M45.8 304.5L914.2 304.5" stroke="#39ff6a" stroke-opacity=".16" stroke-width="1" fill="none"/>
-<path class="b f0" d="M80.7 257.9l16.2 0 0 1.6 -16.2 0z"/><path class="b s0" d="M101.9 250.4l-5 7.5 0 1.6 5 -7.5z"/><path class="b t0" d="M85.7 250.4l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M96.9 248.6l16.2 0 0 10.9 -16.2 0z"/><path class="b s1" d="M118.1 241.1l-5 7.5 0 10.9 5 -7.5z"/><path class="b t1" d="M101.9 241.1l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M113.1 233.2l16.2 0 0 26.3 -16.2 0z"/><path class="b s1" d="M134.3 225.7l-5 7.5 0 26.3 5 -7.5z"/><path class="b t1" d="M118.1 225.7l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M129.3 233.2l16.2 0 0 26.3 -16.2 0z"/><path class="b s1" d="M150.5 225.7l-5 7.5 0 26.3 5 -7.5z"/><path class="b t1" d="M134.3 225.7l16.2 0 -5 7.5 -16.2 0z"/>
@@ -109,6 +108,7 @@
 <path class="b f1" d="M869.5 256.1l16.2 0 0 10.9 -16.2 0z"/><path class="b s1" d="M890.7 248.6l-5 7.5 0 10.9 5 -7.5z"/><path class="b t1" d="M874.5 248.6l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M885.7 238l16.2 0 0 29 -16.2 0z"/><path class="b s1" d="M906.9 230.5l-5 7.5 0 29 5 -7.5z"/><path class="b t1" d="M890.7 230.5l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f2" d="M901.9 216.4l16.2 0 0 50.6 -16.2 0z"/><path class="b s2" d="M923.1 208.9l-5 7.5 0 50.6 5 -7.5z"/><path class="b t2" d="M906.9 208.9l16.2 0 -5 7.5 -16.2 0z"/>
+<path class="b f0" d="M918.1 265.4l16.2 0 0 1.6 -16.2 0z"/><path class="b s0" d="M939.3 257.9l-5 7.5 0 1.6 5 -7.5z"/><path class="b t0" d="M923.1 257.9l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M70.7 260.1l16.2 0 0 14.4 -16.2 0z"/><path class="b s1" d="M91.9 252.6l-5 7.5 0 14.4 5 -7.5z"/><path class="b t1" d="M75.7 252.6l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f0" d="M86.9 272.9l16.2 0 0 1.6 -16.2 0z"/><path class="b s0" d="M108.1 265.4l-5 7.5 0 1.6 5 -7.5z"/><path class="b t0" d="M91.9 265.4l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M103.1 248.2l16.2 0 0 26.3 -16.2 0z"/><path class="b s1" d="M124.3 240.7l-5 7.5 0 26.3 5 -7.5z"/><path class="b t1" d="M108.1 240.7l16.2 0 -5 7.5 -16.2 0z"/>
@@ -469,6 +469,6 @@
 <rect x="115" y="578" width="11" height="11" rx="2" fill="#26a641"/>
 <rect x="130" y="578" width="11" height="11" rx="2" fill="#39d353"/>
 <text x="152" y="588" font-size="11" fill="#8b949e">more</text>
-<text x="960" y="588" font-size="11" fill="#8b949e" text-anchor="end">auto-updated 2026-12-20 21:33 UTC  //  peak day Aug 01</text>
+<text x="960" y="588" font-size="11" fill="#8b949e" text-anchor="end">auto-updated 2026-12-21 05:33 UTC  //  peak day Aug 01</text>
 <g stroke="#39ff6a" stroke-width="2" fill="none" stroke-linecap="square"><path d="M10 34V10H34"/><path d="M990 34V10H966"/><path d="M10 586V610H34"/><path d="M990 586V610H966"/></g>
 </svg>
