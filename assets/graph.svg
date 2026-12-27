@@ -56,7 +56,7 @@
 <path class="b f1" d="M874.5 238.8l16.2 0 0 20.7 -16.2 0z"/><path class="b s1" d="M895.7 231.3l-5 7.5 0 20.7 5 -7.5z"/><path class="b t1" d="M879.5 231.3l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M890.7 248.6l16.2 0 0 10.9 -16.2 0z"/><path class="b s1" d="M911.9 241.1l-5 7.5 0 10.9 5 -7.5z"/><path class="b t1" d="M895.7 241.1l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M906.9 248.6l16.2 0 0 10.9 -16.2 0z"/><path class="b s1" d="M928.1 241.1l-5 7.5 0 10.9 5 -7.5z"/><path class="b t1" d="M911.9 241.1l16.2 0 -5 7.5 -16.2 0z"/>
-<path class="b f2" d="M923.1 222.9l16.2 0 0 36.6 -16.2 0z"/><path class="b s2" d="M944.3 215.4l-5 7.5 0 36.6 5 -7.5z"/><path class="b t2" d="M928.1 215.4l16.2 0 -5 7.5 -16.2 0z"/>
+<path class="b f2" d="M923.1 204.5l16.2 0 0 55 -16.2 0z"/><path class="b s2" d="M944.3 197l-5 7.5 0 55 5 -7.5z"/><path class="b t2" d="M928.1 197l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M75.7 256.1l16.2 0 0 10.9 -16.2 0z"/><path class="b s1" d="M96.9 248.6l-5 7.5 0 10.9 5 -7.5z"/><path class="b t1" d="M80.7 248.6l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M91.9 243.4l16.2 0 0 23.6 -16.2 0z"/><path class="b s1" d="M113.1 235.9l-5 7.5 0 23.6 5 -7.5z"/><path class="b t1" d="M96.9 235.9l16.2 0 -5 7.5 -16.2 0z"/>
 <path class="b f1" d="M108.1 232.9l16.2 0 0 34.1 -16.2 0z"/><path class="b s1" d="M129.3 225.4l-5 7.5 0 34.1 5 -7.5z"/><path class="b t1" d="M113.1 225.4l16.2 0 -5 7.5 -16.2 0z"/>
@@ -392,8 +392,8 @@
 <text x="58" y="434" font-size="10" fill="#8b949e" text-anchor="end">150</text>
 <text x="58" y="399" font-size="10" fill="#8b949e" text-anchor="end">200</text>
 <path d="M66 536H934M66 501H934M66 466H934M66 431H934M66 396H934" stroke="#39ff6a" stroke-opacity=".18" stroke-width="1" fill="none"/>
-<path d="M66 536L66 510.8L82.7 483.5L99.4 491.2L116.1 503.1L132.8 495.4L149.5 502.4L166.2 509.4L182.8 473L199.5 482.1L216.2 460.4L232.9 466L249.6 421.9L266.3 495.4L283 435.9L299.7 510.8L316.4 494.7L333.1 491.2L349.8 468.1L366.5 468.8L383.2 465.3L399.8 507.3L416.5 478.6L433.2 459.7L449.9 511.5L466.6 457.6L483.3 466L500 468.8L516.7 473.7L533.4 508L550.1 450.6L566.8 424.7L583.5 453.4L600.2 461.8L616.8 484.9L633.5 493.3L650.2 469.5L666.9 498.2L683.6 482.1L700.3 512.9L717 507.3L733.7 495.4L750.4 453.4L767.1 479.3L783.8 503.1L800.5 510.1L817.2 500.3L833.8 513.6L850.5 514.3L867.2 491.9L883.9 514.3L900.6 515.7L917.3 509.4L934 529L934 536z" fill="url(#ar)"/>
-<path d="M66 510.8L82.7 483.5L99.4 491.2L116.1 503.1L132.8 495.4L149.5 502.4L166.2 509.4L182.8 473L199.5 482.1L216.2 460.4L232.9 466L249.6 421.9L266.3 495.4L283 435.9L299.7 510.8L316.4 494.7L333.1 491.2L349.8 468.1L366.5 468.8L383.2 465.3L399.8 507.3L416.5 478.6L433.2 459.7L449.9 511.5L466.6 457.6L483.3 466L500 468.8L516.7 473.7L533.4 508L550.1 450.6L566.8 424.7L583.5 453.4L600.2 461.8L616.8 484.9L633.5 493.3L650.2 469.5L666.9 498.2L683.6 482.1L700.3 512.9L717 507.3L733.7 495.4L750.4 453.4L767.1 479.3L783.8 503.1L800.5 510.1L817.2 500.3L833.8 513.6L850.5 514.3L867.2 491.9L883.9 514.3L900.6 515.7L917.3 509.4L934 529" fill="none" stroke="#39ff6a" stroke-width="2" stroke-linejoin="miter" stroke-dasharray="1547.8" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" from="1547.8" to="0" dur="2.4s" fill="freeze"/></path>
+<path d="M66 536L66 510.8L82.7 483.5L99.4 491.2L116.1 503.1L132.8 495.4L149.5 502.4L166.2 509.4L182.8 473L199.5 482.1L216.2 460.4L232.9 466L249.6 421.9L266.3 495.4L283 435.9L299.7 510.8L316.4 494.7L333.1 491.2L349.8 468.1L366.5 468.8L383.2 465.3L399.8 507.3L416.5 478.6L433.2 459.7L449.9 511.5L466.6 457.6L483.3 466L500 468.8L516.7 473.7L533.4 508L550.1 450.6L566.8 424.7L583.5 453.4L600.2 461.8L616.8 484.9L633.5 493.3L650.2 469.5L666.9 498.2L683.6 482.1L700.3 512.9L717 507.3L733.7 495.4L750.4 453.4L767.1 479.3L783.8 503.1L800.5 510.1L817.2 500.3L833.8 513.6L850.5 514.3L867.2 491.9L883.9 514.3L900.6 515.7L917.3 509.4L934 523.4L934 536z" fill="url(#ar)"/>
+<path d="M66 510.8L82.7 483.5L99.4 491.2L116.1 503.1L132.8 495.4L149.5 502.4L166.2 509.4L182.8 473L199.5 482.1L216.2 460.4L232.9 466L249.6 421.9L266.3 495.4L283 435.9L299.7 510.8L316.4 494.7L333.1 491.2L349.8 468.1L366.5 468.8L383.2 465.3L399.8 507.3L416.5 478.6L433.2 459.7L449.9 511.5L466.6 457.6L483.3 466L500 468.8L516.7 473.7L533.4 508L550.1 450.6L566.8 424.7L583.5 453.4L600.2 461.8L616.8 484.9L633.5 493.3L650.2 469.5L666.9 498.2L683.6 482.1L700.3 512.9L717 507.3L733.7 495.4L750.4 453.4L767.1 479.3L783.8 503.1L800.5 510.1L817.2 500.3L833.8 513.6L850.5 514.3L867.2 491.9L883.9 514.3L900.6 515.7L917.3 509.4L934 523.4" fill="none" stroke="#39ff6a" stroke-width="2" stroke-linejoin="miter" stroke-dasharray="1543.8" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" from="1543.8" to="0" dur="2.4s" fill="freeze"/></path>
 <circle cx="66" cy="510.8" r="2.2" fill="#0b0f14" stroke="#39ff6a" stroke-width="1"/>
 <circle cx="82.7" cy="483.5" r="2.2" fill="#0b0f14" stroke="#39ff6a" stroke-width="1"/>
 <circle cx="99.4" cy="491.2" r="2.2" fill="#0b0f14" stroke="#39ff6a" stroke-width="1"/>
@@ -446,7 +446,7 @@
 <circle cx="883.9" cy="514.3" r="2.2" fill="#0b0f14" stroke="#39ff6a" stroke-width="1"/>
 <circle cx="900.6" cy="515.7" r="2.2" fill="#0b0f14" stroke="#39ff6a" stroke-width="1"/>
 <circle cx="917.3" cy="509.4" r="2.2" fill="#0b0f14" stroke="#39ff6a" stroke-width="1"/>
-<circle cx="934" cy="529" r="2.2" fill="#0b0f14" stroke="#39ff6a" stroke-width="1"/>
+<circle cx="934" cy="523.4" r="2.2" fill="#0b0f14" stroke="#39ff6a" stroke-width="1"/>
 <text x="249.6" y="411.9" font-size="11" fill="#e6edf3" text-anchor="middle">163</text>
 <text x="40" y="52" font-size="26" font-weight="800" fill="#e6edf3">CONTRIBUTION MATRIX</text>
 <text x="40" y="74" font-size="12" fill="#0e8a3a">// github.com/iamaako  /  last 12 months  /  3D skyline: height = contributions per day</text>
@@ -461,7 +461,7 @@
 <text x="730.4" y="62" font-size="17" font-weight="700" fill="#39ff6a" text-anchor="middle">345/365</text>
 <polygon points="616,28 678,28 668,70 606,70" fill="#0d1117" stroke="#0e8a3a" stroke-width="1.2"/>
 <text x="642" y="42" font-size="9" fill="#8b949e" text-anchor="middle" letter-spacing="1">TOTAL</text>
-<text x="642" y="62" font-size="17" font-weight="700" fill="#39ff6a" text-anchor="middle">3,827</text>
+<text x="642" y="62" font-size="17" font-weight="700" fill="#39ff6a" text-anchor="middle">3,835</text>
 <text x="40" y="588" font-size="11" fill="#8b949e">less</text>
 <rect x="70" y="578" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="85" y="578" width="11" height="11" rx="2" fill="#0e4429"/>
@@ -469,6 +469,6 @@
 <rect x="115" y="578" width="11" height="11" rx="2" fill="#26a641"/>
 <rect x="130" y="578" width="11" height="11" rx="2" fill="#39d353"/>
 <text x="152" y="588" font-size="11" fill="#8b949e">more</text>
-<text x="960" y="588" font-size="11" fill="#8b949e" text-anchor="end">auto-updated 2026-12-27 05:39 UTC  //  peak day Aug 01</text>
+<text x="960" y="588" font-size="11" fill="#8b949e" text-anchor="end">auto-updated 2026-12-27 13:10 UTC  //  peak day Aug 01</text>
 <g stroke="#39ff6a" stroke-width="2" fill="none" stroke-linecap="square"><path d="M10 34V10H34"/><path d="M990 34V10H966"/><path d="M10 586V610H34"/><path d="M990 586V610H966"/></g>
 </svg>
